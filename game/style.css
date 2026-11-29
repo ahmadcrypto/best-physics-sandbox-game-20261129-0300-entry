@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #101a26;
+  color: #e8eef5;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#app { max-width: 1300px; margin: 0 auto; padding: 10px 12px 16px; }
+#topbar {
+  display: flex; justify-content: space-between; align-items: baseline;
+  flex-wrap: wrap; gap: 8px; padding: 4px 2px 10px;
+}
+#brand { font-size: 26px; font-weight: 800; letter-spacing: 0.5px; }
+#brand span { font-size: 16px; font-weight: 400; color: #9fb4c8; }
+#stats { display: flex; gap: 18px; font-size: 15px; color: #c6d4e2; }
+#stats b { color: #ffd98a; font-size: 17px; }
+
+#toolbar {
+  display: flex; flex-wrap: wrap; gap: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px; padding: 8px 10px;
+}
+#toolbar .group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+#toolbar .label {
+  font-size: 12px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 1px; color: #8fa6bb; margin-right: 2px;
+}
+button {
+  background: #223349; color: #e8eef5;
+  border: 1px solid #3a5068; border-radius: 8px;
+  padding: 7px 11px; font-size: 14px; cursor: pointer;
+}
+button:hover { background: #2d4560; }
+button.active {
+  background: #ffd98a; color: #1c2733; border-color: #ffd98a;
+  font-weight: 700;
+}
+#btn-quake { background: #5a2b2b; border-color: #8a4444; }
+#btn-quake:hover { background: #6d3636; }
+#btn-wind { background: #274b5e; border-color: #3d6b82; }
+#btn-wind:hover { background: #315d74; }
+
+#challenge-bar {
+  margin: 8px 2px 0; font-size: 15px; color: #ffd98a;
+  min-height: 22px;
+}
+#stage { position: relative; margin-top: 4px; }
+#game-canvas {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  background: #1d3a5f; border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  cursor: crosshair; touch-action: none;
+}
+#help-card {
+  position: absolute; top: 14px; left: 14px; right: 14px;
+  max-width: 620px; margin: 0 auto;
+  background: rgba(12, 20, 30, 0.94); border: 1px solid #3a5068;
+  border-radius: 12px; padding: 16px 20px; font-size: 15px; line-height: 1.55;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+#help-card h2 { margin: 0 0 8px; font-size: 19px; }
+#help-card p { margin: 8px 0; }
+#help-card.hidden, #selftest { display: none; }
+#hint { margin-top: 8px; font-size: 13px; color: #8fa6bb; text-align: center; }
