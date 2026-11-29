@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRAVITARIA — Bengkel Runtuh</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">🧱 GRAVITARIA <span>— Bengkel Runtuh</span></div>
+    <div id="stats">
+      <span>Bagian: <b id="stat-parts">0</b></span>
+      <span>Tinggi: <b id="stat-height">0.0 m</b></span>
+      <span>Skor: <b id="stat-score">0</b></span>
+    </div>
+  </header>
+
+  <div id="toolbar">
+    <div class="group" id="tools">
+      <span class="label">Alat</span>
+      <button data-tool="hand" class="tool active" title="Seret benda (0)">✋ Tangan</button>
+      <button data-tool="box" class="tool" title="Balok kayu (1)">🟫 Balok</button>
+      <button data-tool="ball" class="tool" title="Bola karet (2)">🔴 Bola</button>
+      <button data-tool="wheel" class="tool" title="Roda (3)">⚙️ Roda</button>
+      <button data-tool="plank" class="tool" title="Papan logam (4)">▬ Papan</button>
+      <button data-tool="hinge" class="tool" title="Klik dua benda untuk mengengsel (5)">🔗 Engsel</button>
+      <button data-tool="erase" class="tool" title="Hapus benda (6)">🧽 Hapus</button>
+    </div>
+    <div class="group" id="actions">
+      <span class="label">Uji</span>
+      <button id="btn-wind" title="Tiup angin (W)">💨 Tiup Angin</button>
+      <button id="btn-quake" title="Guncang tanah — uji runtuh (E)">🌋 Uji Runtuh</button>
+      <button id="btn-gravity" title="Ganti gravitasi (G)">🌍 Gravitasi: Normal</button>
+      <button id="btn-reset" title="Kembali ke bangunan awal">↺ Reset</button>
+      <button id="btn-clear" title="Hapus semua bagianmu">🗑 Bersihkan</button>
+      <button id="btn-pause" title="Jeda (Spasi)">⏸ Jeda</button>
+      <button id="btn-sound" title="Suara">🔊 Suara</button>
+      <button id="btn-help" title="Bantuan (H)">❓ Bantuan</button>
+    </div>
+  </div>
+
+  <div id="challenge-bar"><span id="challenge-status">Bangun menara sampai garis merah, tahan 5 detik</span></div>
+
+  <div id="stage">
+    <canvas id="game-canvas" width="1280" height="720"></canvas>
+    <div id="help-card" class="hidden">
+      <h2>Cara main</h2>
+      <p><b>Tangan (0):</b> seret benda apa saja. <b>Balok / Bola / Roda / Papan (1–4):</b> klik untuk meletakkan, <b>R</b> memutar. <b>Engsel (5):</b> klik dua benda — benda kedua menempel di yang pertama, jadi roda bisa dipasang ke sasis mobil. <b>Hapus (6):</b> klik benda untuk membuangnya.</p>
+      <p><b>💨 Tiup Angin (W)</b> mendorong semua benda. <b>🌋 Uji Runtuh (E)</b> mengguncang tanah — menara yang rapuh ambruk. <b>🌍 Gravitasi (G)</b> berganti Normal → Rendah → Nol.</p>
+      <p><b>Tantangan:</b> tumpuk bagianmu sampai melewati garis merah 4 meter dan tahan 5 detik — dapat +500 poin. Roda + balok + engsel = kendaraan. Coba luncurkan dari papan miring!</p>
+      <p><b>Spasi</b> jeda · <b>H</b> tutup kartu ini.</p>
+    </div>
+    <div id="selftest"></div>
+  </div>
+
+  <footer id="hint">Klik untuk meletakkan · Seret untuk memindah · R putar · W angin · E uji runtuh · G gravitasi · Spasi jeda</footer>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

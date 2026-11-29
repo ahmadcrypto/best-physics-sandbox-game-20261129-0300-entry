@@ -1,0 +1,4 @@
+out/
+*.log
+record.log
+.DS_Store
